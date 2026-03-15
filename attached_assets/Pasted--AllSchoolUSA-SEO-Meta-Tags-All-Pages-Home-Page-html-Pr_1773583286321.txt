@@ -1,0 +1,142 @@
+🔍 AllSchoolUSA — SEO Meta Tags (All Pages)
+
+🏠 Home Page
+html<!-- Primary Meta Tags -->
+<title>AllSchoolUSA | Study & Work Abroad — Admissions, Visa & Immigration Agency</title>
+<meta name="description" content="AllSchoolUSA is an internationally trusted education and immigration agency helping students and professionals gain admission into top schools worldwide, process visas, and transition successfully to life abroad." />
+<meta name="keywords" content="study abroad agency, international admissions, student visa processing, work abroad, immigration consultant, university admissions, study in USA, study in Canada, study in UK, school placement agency" />
+<meta name="author" content="AllSchoolUSA" />
+<meta name="robots" content="index, follow" />
+
+<!-- Open Graph (Facebook, WhatsApp, LinkedIn previews) -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://allschoolusa.com/" />
+<meta property="og:title" content="AllSchoolUSA | Study & Work Abroad — Admissions, Visa & Immigration Agency" />
+<meta property="og:description" content="From school admissions to visa processing and post-arrival support — AllSchoolUSA handles your entire journey to studying or working abroad." />
+<meta property="og:image" content="https://allschoolusa.com/img/og-home.jpg" />
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="AllSchoolUSA | Study & Work Abroad" />
+<meta name="twitter:description" content="Trusted education and immigration agency. Admissions, visas, job placement, and full support — all in one place." />
+<meta name="twitter:image" content="https://allschoolusa.com/img/og-home.jpg" />
+
+<!-- Canonical -->
+<link rel="canonical" href="https://allschoolusa.com/" />
+
+👥 About Page
+html<!-- Primary Meta Tags -->
+<title>About Us | AllSchoolUSA — 7+ Years of Trusted Global Education Consulting</title>
+<meta name="description" content="Learn about AllSchoolUSA — an internationally trusted agency with 7+ years of experience helping students and professionals study, work, and settle abroad. Our mission, values, and team." />
+<meta name="keywords" content="about AllSchoolUSA, education consultancy, immigration agency, study abroad consultants, trusted visa agency, international education experts" />
+<meta name="robots" content="index, follow" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://allschoolusa.com/about" />
+<meta property="og:title" content="About AllSchoolUSA — Your Trusted Global Education Partner" />
+<meta property="og:description" content="7+ years of experience. 1,000+ successful placements. Meet the team behind AllSchoolUSA and learn how we've helped thousands build futures abroad." />
+<meta property="og:image" content="https://allschoolusa.com/img/og-about.jpg" />
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="About AllSchoolUSA" />
+<meta name="twitter:description" content="7+ years helping students and professionals study, work, and settle abroad. Learn our story, mission, and values." />
+<meta name="twitter:image" content="https://allschoolusa.com/img/og-about.jpg" />
+
+<!-- Canonical -->
+<link rel="canonical" href="https://allschoolusa.com/about" />
+
+🛠 Services Page
+html<!-- Primary Meta Tags -->
+<title>Our Services | AllSchoolUSA — Admissions, Visa, Immigration & Career Placement</title>
+<meta name="description" content="AllSchoolUSA offers end-to-end services including school and university admissions for all disciplines, student and work visa processing, immigration consulting, job placement, and pre-departure support." />
+<meta name="keywords" content="school admissions abroad, university application service, student visa processing, work visa agency, immigration consulting, job placement abroad, credential evaluation, pre-departure support, study abroad services" />
+<meta name="robots" content="index, follow" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://allschoolusa.com/services" />
+<meta property="og:title" content="Our Services | AllSchoolUSA — Full Support from Application to Arrival" />
+<meta property="og:description" content="Admissions for all disciplines and degree levels. Student and work visas. Career placement. Pre-departure and post-arrival support. Everything you need to succeed abroad — in one agency." />
+<meta property="og:image" content="https://allschoolusa.com/img/og-services.jpg" />
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="AllSchoolUSA Services — Admissions, Visas & Career Placement" />
+<meta name="twitter:description" content="All disciplines. All degree levels. All destinations. Full support from school application to arrival abroad." />
+<meta name="twitter:image" content="https://allschoolusa.com/img/og-services.jpg" />
+
+<!-- Canonical -->
+<link rel="canonical" href="https://allschoolusa.com/services" />
+
+🌍 Countries Page
+html<!-- Primary Meta Tags -->
+<title>Study & Work Abroad Destinations | AllSchoolUSA — USA, Canada, UK, Australia & More</title>
+<meta name="description" content="Explore top study and work abroad destinations served by AllSchoolUSA — including the USA, Canada, UK, Malta, Australia, Germany, Ireland, and the Netherlands. Find the right country for your goals." />
+<meta name="keywords" content="study in USA, study in Canada, study in UK, study in Australia, study in Germany, study in Ireland, study in Malta, study in Netherlands, work abroad destinations, international student destinations" />
+<meta name="robots" content="index, follow" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://allschoolusa.com/countries" />
+<meta property="og:title" content="Study & Work Abroad Destinations | AllSchoolUSA" />
+<meta property="og:description" content="USA, Canada, UK, Malta, Australia, Germany, Ireland, Netherlands — explore the best destinations for international students and professionals and find your perfect fit." />
+<meta property="og:image" content="https://allschoolusa.com/img/og-countries.jpg" />
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Top Study & Work Abroad Destinations — AllSchoolUSA" />
+<meta name="twitter:description" content="Explore 8+ top destinations for studying and working abroad. Find the right country, visa type, and popular fields for your goals." />
+<meta name="twitter:image" content="https://allschoolusa.com/img/og-countries.jpg" />
+
+<!-- Canonical -->
+<link rel="canonical" href="https://allschoolusa.com/countries" />
+
+📞 Contact Page
+html<!-- Primary Meta Tags -->
+<title>Contact AllSchoolUSA | Free Consultation — Study & Work Abroad Advisors</title>
+<meta name="description" content="Get in touch with AllSchoolUSA for a free consultation. Our expert advisors are ready to help you navigate school admissions, visa applications, and your full journey to life abroad." />
+<meta name="keywords" content="contact AllSchoolUSA, free study abroad consultation, immigration advisor contact, school admissions enquiry, visa consultation, WhatsApp study abroad" />
+<meta name="robots" content="index, follow" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://allschoolusa.com/contact" />
+<meta property="og:title" content="Contact AllSchoolUSA — Get Your Free Consultation Today" />
+<meta property="og:description" content="Ready to start your journey abroad? Reach out to our advisors for a free, no-obligation consultation. We'll map out your pathway to studying or working overseas." />
+<meta property="og:image" content="https://allschoolusa.com/img/og-contact.jpg" />
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Contact AllSchoolUSA — Free Study Abroad Consultation" />
+<meta name="twitter:description" content="Talk to an advisor today. Free consultation for school admissions, visa processing, and international career placement." />
+<meta name="twitter:image" content="https://allschoolusa.com/img/og-contact.jpg" />
+
+<!-- Canonical -->
+<link rel="canonical" href="https://allschoolusa.com/contact" />
+
+🌐 Global Tags (paste in every page's <head>)
+html<!-- Favicon -->
+<link rel="icon" type="image/png" href="/img/favicon.png" />
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
+
+<!-- Viewport & Charset -->
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<!-- Theme Color (browser tab color on mobile) -->
+<meta name="theme-color" content="#0A2240" />
+
+<!-- Geo Targeting (optional but helpful) -->
+<meta name="geo.region" content="US" />
+<meta name="geo.placename" content="New York" />
+
+<!-- Language -->
+<meta http-equiv="Content-Language" content="en" />
+
+<!-- Site Verification (add after connecting Google Search Console) -->
+<meta name="google-site-verification" content="YOUR_GOOGLE_VERIFICATION_CODE" />
+
+📋 Quick Reference Summary
+PageTitle Tag FocusPrimary KeywordHomeAdmissions + Visa + Immigration Agencystudy abroad agencyAbout7+ Years Experience + Trustededucation consultancyServicesAll disciplines + All levelsschool admissions abroadCountries8 destinations listedstudy in USA / Canada / UKContactFree Consultationimmigration advisor contact

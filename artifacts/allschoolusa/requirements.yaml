@@ -1,0 +1,14 @@
+packages:
+  "framer-motion": "For smooth page transitions, scroll reveals, and stats animations"
+  "embla-carousel-react": "For the hero and testimonial carousels"
+  "embla-carousel-autoplay": "For auto-playing the hero carousel"
+  "react-countup": "For animated stats counters on the home page"
+  "react-helmet-async": "For SEO meta tags on all pages"
+  "lucide-react": "For beautiful consistent icons across the site"
+
+images: []
+
+notes:
+  - "Pure frontend brochure website with no backend API needed."
+  - "Contact form uses Formspree standard HTML action."
+  - "Using Unsplash for high-quality stock imagery per instructions."

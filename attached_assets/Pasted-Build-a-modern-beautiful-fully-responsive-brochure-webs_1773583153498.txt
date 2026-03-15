@@ -1,0 +1,211 @@
+Build a modern, beautiful, fully responsive brochure website for "AllSchoolUSA" — 
+an internationally trusted education and immigration agency that helps students and 
+professionals from around the world gain admission into schools and universities abroad, 
+secure visas, and transition successfully into new lives overseas. They handle ALL 
+academic disciplines and levels. Target audience: students and professionals from 
+Africa, Asia, and other regions seeking to study or work in the USA, Canada, UK, 
+Malta, Australia, Germany, Ireland, and beyond.
+
+This is a BROCHURE website only — no login, no dashboard, no application portal. 
+Just a stunning, informative, high-converting marketing site.
+
+---
+
+## TECH STACK
+- React + Tailwind CSS (single page app with smooth scroll OR multi-page with React Router)
+- No backend needed
+- All forms submit via EmailJS or Formspree (no server required)
+- Hosted on Replit
+
+---
+
+## COLOR PALETTE & DESIGN
+- Primary: Deep Navy Blue #0A2240
+- Accent: Gold/Amber #F5A623
+- Background: White #FFFFFF + light grey #F8F9FA for section alternation
+- Font: Poppins (Google Fonts) — bold headings, regular body
+- Style: Premium, trustworthy, international — think British Council meets a modern agency
+- Smooth scroll animations on all sections (AOS.js or Framer Motion)
+- Fully mobile responsive (mobile-first)
+- Sticky navbar with logo, nav links, and a gold "Apply Now" CTA button
+- WhatsApp floating chat button fixed at bottom-right corner
+- Page transitions and hover effects throughout
+
+---
+
+## SITE STRUCTURE & PAGES
+
+### Page 1: Home (/)
+
+#### Section 1 — Hero/Banner
+- Full-width image carousel (3 slides) with overlay text:
+  Slide 1: "Get Admitted into Top Schools & Universities Worldwide" — CTA: "Start Your Application"
+  Slide 2: "From Your Country to the World" — CTA: "Explore Our Services"
+  Slide 3: "Your Global Transition, Simplified" — CTA: "Talk to an Advisor"
+- Each slide has a background image of students/universities
+
+#### Section 2 — Stats Bar
+Animated counters:
+- 7+ Years Experience
+- 1,000+ Students Placed
+- 20+ Partner Universities
+- 10+ Destination Countries
+
+#### Section 3 — About Snippet
+- Short intro: who AllSchoolUSA is, what they do
+- 4 bullet trust points: Genuine Assistance | Fast Execution | Expert Guidance | Global Reach
+- "Learn More About Us" button linking to About page
+
+#### Section 4 — Services Overview
+- 6 service cards in a grid with icon, title, short description:
+  1. School & University Admissions (all levels, all disciplines)
+  2. Student Visa Processing
+  3. Work Visa & Job Placement
+  4. Immigration Consulting
+  5. Career Pathway Counselling
+  6. Pre-Departure & Post-Arrival Support
+- Each card has a "Learn More" link to Services page
+
+#### Section 5 — How It Works
+- 4-step horizontal process (with icons and connecting line):
+  Step 1: Submit Enquiry
+  Step 2: Free Consultation
+  Step 3: Application & Visa Processing
+  Step 4: Arrive & Settle In
+
+#### Section 6 — Destination Countries
+- Flag cards for: USA, Canada, UK, Malta, Australia, Germany, Ireland, Netherlands
+- Each card: flag image, country name, one-line description
+- Hover effect with "Explore" button
+
+#### Section 7 — Why Choose AllSchoolUSA
+- Split layout (image left, content right)
+- 5 reasons with checkmark icons:
+  ✅ 100% Genuine, No False Promises
+  ✅ End-to-End Support from Application to Arrival
+  ✅ All Disciplines & All Degree Levels
+  ✅ Experienced, Certified Advisors
+  ✅ Proven Track Record of Successful Placements
+
+#### Section 8 — Testimonials
+- Carousel of 3 client testimonial cards:
+  Photo, Name, Country, Program/Destination, Review text, Star rating
+
+#### Section 9 — CTA Banner
+- Full-width navy blue banner:
+  "Ready to Study or Work Abroad? Let's Make It Happen."
+  Gold button: "Get Free Consultation"
+
+#### Section 10 — Footer
+- Logo + tagline: "Your Trusted Partner in Global Education & Immigration"
+- 4 columns: Quick Links | Our Services | Contact Info | Opening Hours
+- Social icons: Facebook, Instagram, LinkedIn, WhatsApp, YouTube
+- Newsletter signup (EmailJS or Formspree)
+- Copyright: "© 2025 AllSchoolUSA. All Rights Reserved."
+
+---
+
+### Page 2: About (/about)
+
+- Page hero banner: "About AllSchoolUSA" with breadcrumb
+- Our Story section: founding, mission, vision
+- What We Do — 3 core pillars:
+  1. School & University Admissions
+  2. Visa & Immigration Support
+  3. Career & Job Placement
+- Core Values: 4 cards with icon — Integrity, Speed, Expertise, Global Reach
+- Meet the Team: placeholder cards (Name, Role, Photo, LinkedIn icon)
+- Accreditations / Partner logos strip (placeholder)
+- CTA at bottom: "Start Your Journey Today" → links to Contact page
+
+---
+
+### Page 3: Services (/services)
+
+Organized into 3 main categories:
+
+#### 🎓 Admissions Services
+- Primary & Secondary School Placement
+- Undergraduate Admissions (all fields)
+- Postgraduate Admissions (Master's)
+- Doctoral Admissions (Ph.D.)
+- Diploma & Vocational Programs
+- Language Schools & Foundation Courses
+- Fields: Medicine, Nursing, Engineering, Business, Law, IT, Arts, Education, Agriculture, Social Sciences, and ALL others
+
+#### 🛂 Visa & Immigration Services
+- Student Visa
+- Work Visa
+- Dependent & Family Visa
+- Visitor Visa Guidance
+
+#### 💼 Career & Placement Services
+- International Job Placement (all industries)
+- CV & Cover Letter Writing
+- Interview Coaching
+- Professional Credential Evaluation
+- Licensing Support for regulated professions
+
+Each service: icon, title, description, "Enquire Now" button → scrolls to contact form
+
+---
+
+### Page 4: Countries (/countries)
+
+- Page hero: "Destinations We Serve"
+- Full cards for each country:
+  USA | Canada | UK | Malta | Australia | Germany | Ireland | Netherlands
+- Each card includes:
+  - Flag + scenic image
+  - Why study/work there
+  - Popular fields
+  - Average tuition/salary range
+  - Visa type needed
+  - "Apply for [Country]" button → links to Contact page
+
+---
+
+### Page 5: Contact (/contact)
+
+- Page hero: "Get in Touch"
+- Left side — Contact form (EmailJS or Formspree):
+  Full Name, Email, Phone, Nationality, Service Interested In (dropdown), Message
+  Submit button: "Send Enquiry"
+  Success message after submission
+- Right side — Contact details:
+  📍 Address
+  📧 Email
+  📞 Phone / WhatsApp
+  🕐 Opening Hours:
+    Mon–Fri: 9am – 7pm
+    Saturday: 10am – 5pm
+    Sunday: Closed
+- Embedded Google Map (iframe placeholder)
+- WhatsApp direct chat button
+
+---
+
+## ADDITIONAL FEATURES
+- SEO: meta title, description, og:image on every page
+- Favicon with AllSchoolUSA logo
+- Smooth scroll between sections
+- Back-to-top button
+- 404 Not Found page
+- Mobile hamburger menu
+- All images: use high-quality free stock images from Unsplash 
+  (students, universities, travel, city skylines, diverse people)
+- WhatsApp floating button links to: https://wa.me/[PHONE_NUMBER]
+
+---
+
+## BUILD ORDER
+1. Setup React + Tailwind + React Router + AOS animations
+2. Navbar + Footer components
+3. Home page (all 10 sections)
+4. About page
+5. Services page
+6. Countries page
+7. Contact page with working form (EmailJS)
+8. Final polish: animations, mobile responsiveness, SEO meta tags, 404 page
+
+Start with Step 1, 2, and 3 (Home page first).
